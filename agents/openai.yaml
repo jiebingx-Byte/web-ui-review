@@ -1,0 +1,4 @@
+interface:
+  display_name: "网页 UI 验收"
+  short_description: "按页面场景检查布局、滚动与交互，生成问题标注和复测报告"
+  default_prompt: "使用 $web-ui-review 快检当前页面，按实际组件检查布局、滚动和主要操作，先不修改源码。"
